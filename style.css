@@ -1,0 +1,87 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height: 100vh;
+    background-color: #27e0c6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta{
+    width: 450px;
+    height: 550px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+}
+
+.portada{
+    width: 100%;
+    height: 200px;
+    background-image: url("../img/portada.jfif");
+    background-size: cover;
+    background-position: center;
+}
+
+.avatar{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 5px solid white;
+    position: absolute;
+    top: 140px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contenido{
+    margin-top: 80px;
+    padding: 20px;
+}
+
+.ubicacion{
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.descripcion{
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.boton{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.boton:hover{
+    background-color: #333;
+}
+
+.redes{
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+}
+
+.redes a{
+    margin: 0 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
